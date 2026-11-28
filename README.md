@@ -8,6 +8,10 @@ futures month by month — mandatory repayments, plan-specific interest, and the
 write-off date — then gives a direct, plain-English verdict backed by interactive
 charts and a year-by-year table.
 
+**Try it live:** <https://arthur-grainger.github.io/student-loan-app/>
+
+![Screenshot of the calculator showing the verdict, comparison table and loan balance chart](screenshot.png)
+
 Everything lives in **one self-contained `index.html`** — no build step, no backend,
 no external requests — so it can be dropped into any hosting and embedded in a
 WordPress page with an iframe.
@@ -93,3 +97,7 @@ contributions are assumed to stay within the £20,000-a-year ISA allowance.
 
 Ideas for later: undergrad + postgrad loans together, pension-vs-loan comparison,
 career breaks, shareable results.
+
+## Licence
+
+Released under the MIT Licence. See [LICENSE](LICENSE).
